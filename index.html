@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>오늘의 할 일</title>
+
+  <!-- 디자인 파일 연결 -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <h1>오늘의 할 일</h1>
+
+    <!-- 할 일 입력 영역 -->
+    <div>
+      <input
+        type="text"
+        id="todo-input"
+        placeholder="할 일을 입력하세요"
+      >
+
+      <button id="add-button" type="button">
+        추가
+      </button>
+    </div>
+
+    <!-- 할 일 목록 -->
+    <ul id="todo-list">
+      <li>HTML 공부하기</li>
+      <li>산책하기</li>
+    </ul>
+  </main>
+
+  <!-- 기능 파일 연결 -->
+  <script src="app.js"></script>
+</body>
+</html>
